@@ -1,0 +1,214 @@
+[
+  {
+    "_id": "507f1f77bcf86cd799439101",
+    "numero": 301,
+    "andar": 3,
+    "tipo": "suite",
+    "capacidade": 2,
+    "caracteristicas": [
+      "vista para o mar",
+      "banheira de hidromassagem",
+      "mini bar",
+      "ar condicionado",
+      "wifi",
+      "smart TV"
+    ],
+    "descricao": "Suite luxuosa com vista para o oceano Atlântico, banheira de hidromassagem e serviços premium",
+    "status": "disponivel",
+    "imagens": [
+      "quarto_301_01.jpg",
+      "quarto_301_02.jpg",
+      "quarto_301_03.jpg"
+    ],
+    "avaliacoes": [
+      {
+        "_id": "507f1f77bcf86cd799439501",
+        "hospede_id": "507f1f77bcf86cd799439001",
+        "nota": 5,
+        "comentario": "Quarto impecável, vista linda, atendimento excelente!",
+        "data": "2024-03-20T14:30:00Z",
+        "titulo": "Experiência perfeita"
+      },
+      {
+        "_id": "507f1f77bcf86cd799439502",
+        "hospede_id": "507f1f77bcf86cd799439003",
+        "nota": 5,
+        "comentario": "Voltaria com certeza. Tudo muito bem organizado.",
+        "data": "2024-04-10T11:15:00Z",
+        "titulo": "Recomendo muito"
+      }
+    ],
+    "preco_noite_atual": 450.00,
+    "moeda": "BRL",
+    "data_atualizacao": "2024-06-01T00:00:00Z"
+  },
+  {
+    "_id": "507f1f77bcf86cd799439102",
+    "numero": 302,
+    "andar": 3,
+    "tipo": "deluxe",
+    "capacidade": 2,
+    "caracteristicas": [
+      "vista para a cidade",
+      "banheira",
+      "secador de cabelo",
+      "ar condicionado",
+      "wifi",
+      "home office"
+    ],
+    "descricao": "Quarto deluxe espaçoso com vista para a cidade de São Paulo",
+    "status": "disponivel",
+    "imagens": [
+      "quarto_302_01.jpg",
+      "quarto_302_02.jpg"
+    ],
+    "avaliacoes": [
+      {
+        "_id": "507f1f77bcf86cd799439503",
+        "hospede_id": "507f1f77bcf86cd799439004",
+        "nota": 4,
+        "comentario": "Muito confortável. Só senti falta de um minibar maior.",
+        "data": "2024-03-05T16:45:00Z",
+        "titulo": "Muito bom"
+      }
+    ],
+    "preco_noite_atual": 320.00,
+    "moeda": "BRL",
+    "data_atualizacao": "2024-06-01T00:00:00Z"
+  },
+  {
+    "_id": "507f1f77bcf86cd799439103",
+    "numero": 201,
+    "andar": 2,
+    "tipo": "standard",
+    "capacidade": 2,
+    "caracteristicas": [
+      "ar condicionado",
+      "wifi",
+      "cama queen size",
+      "banheiro privativo",
+      "TV"
+    ],
+    "descricao": "Quarto padrão confortável, ideal para viagens de negócios",
+    "status": "disponivel",
+    "imagens": [
+      "quarto_201_01.jpg"
+    ],
+    "avaliacoes": [
+      {
+        "_id": "507f1f77bcf86cd799439504",
+        "hospede_id": "507f1f77bcf86cd799439002",
+        "nota": 4,
+        "comentario": "Ótimo custo benefício. Cama confortável.",
+        "data": "2024-02-14T10:00:00Z",
+        "titulo": "Bom"
+      },
+      {
+        "_id": "507f1f77bcf86cd799439505",
+        "hospede_id": "507f1f77bcf86cd799439007",
+        "nota": 3,
+        "comentario": "Funcional, mas um pouco barulhento.",
+        "data": "2024-05-22T09:30:00Z",
+        "titulo": "Aceitável"
+      }
+    ],
+    "preco_noite_atual": 180.00,
+    "moeda": "BRL",
+    "data_atualizacao": "2024-06-01T00:00:00Z"
+  },
+  {
+    "_id": "507f1f77bcf86cd799439104",
+    "numero": 405,
+    "andar": 4,
+    "tipo": "suite",
+    "capacidade": 4,
+    "caracteristicas": [
+      "vista panorâmica",
+      "2 banheiros",
+      "hidromassagem",
+      "sala de estar",
+      "mini bar completo",
+      "wifi de alta velocidade",
+      "smart TV grande"
+    ],
+    "descricao": "Suite presidencial com capacidade para até 4 pessoas, serviços de concierge",
+    "status": "disponivel",
+    "imagens": [
+      "quarto_405_01.jpg",
+      "quarto_405_02.jpg",
+      "quarto_405_03.jpg",
+      "quarto_405_04.jpg"
+    ],
+    "avaliacoes": [
+      {
+        "_id": "507f1f77bcf86cd799439506",
+        "hospede_id": "507f1f77bcf86cd799439005",
+        "nota": 5,
+        "comentario": "Incrível! Excelente para eventos ou estadias em família.",
+        "data": "2024-01-30T13:20:00Z",
+        "titulo": "Espetacular"
+      }
+    ],
+    "preco_noite_atual": 650.00,
+    "moeda": "BRL",
+    "data_atualizacao": "2024-06-01T00:00:00Z"
+  },
+  {
+    "_id": "507f1f77bcf86cd799439105",
+    "numero": 102,
+    "andar": 1,
+    "tipo": "standard",
+    "capacidade": 1,
+    "caracteristicas": [
+      "ar condicionado",
+      "wifi",
+      "cama solteiro",
+      "banheiro privativo",
+      "TV",
+      "escrivaninha"
+    ],
+    "descricao": "Quarto single confortável, perfeito para viajantes solo",
+    "status": "disponivel",
+    "imagens": [
+      "quarto_102_01.jpg"
+    ],
+    "avaliacoes": [
+      {
+        "_id": "507f1f77bcf86cd799439507",
+        "hospede_id": "507f1f77bcf86cd799439008",
+        "nota": 4,
+        "comentario": "Perfeito para quem viaja sozinho. Espaço bem aproveitado.",
+        "data": "2024-02-28T12:00:00Z",
+        "titulo": "Recomendado"
+      }
+    ],
+    "preco_noite_atual": 120.00,
+    "moeda": "BRL",
+    "data_atualizacao": "2024-06-01T00:00:00Z"
+  },
+  {
+    "_id": "507f1f77bcf86cd799439106",
+    "numero": 303,
+    "andar": 3,
+    "tipo": "deluxe",
+    "capacidade": 3,
+    "caracteristicas": [
+      "vista para jardim",
+      "banheira",
+      "ar condicionado",
+      "wifi",
+      "mini bar",
+      "cama casal + cama solteiro"
+    ],
+    "descricao": "Quarto deluxe com vista para o jardim interno, ideal para famílias pequenas",
+    "status": "indisponivel",
+    "imagens": [
+      "quarto_303_01.jpg",
+      "quarto_303_02.jpg"
+    ],
+    "avaliacoes": [],
+    "preco_noite_atual": 280.00,
+    "moeda": "BRL",
+    "data_atualizacao": "2024-06-01T00:00:00Z"
+  }
+]

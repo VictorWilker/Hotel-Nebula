@@ -1,0 +1,127 @@
+[
+  {
+    "_id": "507f1f77bcf86cd799439201",
+    "nome": "Maria Santos",
+    "cargo": "Camareira",
+    "departamento": "Limpeza",
+    "email": "maria.santos@hotelnebula.com",
+    "telefone": "+55 11 97654-3210",
+    "data_admissao": "2022-06-15T00:00:00Z",
+    "turno": "matutino",
+    "ativo": true,
+    "formacoes": [
+      "Limpeza Hospitalar",
+      "Atendimento ao Hóspede"
+    ]
+  },
+  {
+    "_id": "507f1f77bcf86cd799439202",
+    "nome": "João Costa",
+    "cargo": "Recepcionista",
+    "departamento": "Recepção",
+    "email": "joao.costa@hotelnebula.com",
+    "telefone": "+55 11 98765-4321",
+    "data_admissao": "2021-03-20T00:00:00Z",
+    "turno": "integral",
+    "ativo": true,
+    "formacoes": [
+      "Hotelaria",
+      "Atendimento ao Cliente",
+      "Inglês avançado"
+    ]
+  },
+  {
+    "_id": "507f1f77bcf86cd799439203",
+    "nome": "Carla Silva",
+    "cargo": "Chef de Cozinha",
+    "departamento": "Alimentos e Bebidas",
+    "email": "carla.silva@hotelnebula.com",
+    "telefone": "+55 11 99876-5432",
+    "data_admissao": "2020-01-10T00:00:00Z",
+    "turno": "matutino",
+    "ativo": true,
+    "formacoes": [
+      "Gastronomia",
+      "Cozinha Internacional",
+      "Manipulação de Alimentos"
+    ]
+  },
+  {
+    "_id": "507f1f77bcf86cd799439204",
+    "nome": "Pedro Gomes",
+    "cargo": "Gerente de Hotel",
+    "departamento": "Administração",
+    "email": "pedro.gomes@hotelnebula.com",
+    "telefone": "+55 11 98234-5678",
+    "data_admissao": "2019-08-05T00:00:00Z",
+    "turno": "integral",
+    "ativo": true,
+    "formacoes": [
+      "Administração Hoteleira",
+      "Gestão de Pessoas",
+      "Contabilidade"
+    ]
+  },
+  {
+    "_id": "507f1f77bcf86cd799439205",
+    "nome": "Lúcia Martins",
+    "cargo": "Governanta",
+    "departamento": "Limpeza",
+    "email": "lucia.martins@hotelnebula.com",
+    "telefone": "+55 11 97789-0123",
+    "data_admissao": "2021-11-15T00:00:00Z",
+    "turno": "matutino",
+    "ativo": true,
+    "formacoes": [
+      "Supervisão de Limpeza",
+      "Controle de Qualidade"
+    ]
+  },
+  {
+    "_id": "507f1f77bcf86cd799439206",
+    "nome": "Anderson Oliveira",
+    "cargo": "Garçom",
+    "departamento": "Alimentos e Bebidas",
+    "email": "anderson.oliveira@hotelnebula.com",
+    "telefone": "+55 11 98901-2345",
+    "data_admissao": "2023-02-01T00:00:00Z",
+    "turno": "noturno",
+    "ativo": true,
+    "formacoes": [
+      "Gastronomia e Bebidas",
+      "Atendimento ao Hóspede"
+    ]
+  },
+  {
+    "_id": "507f1f77bcf86cd799439207",
+    "nome": "Fernanda Rocha",
+    "cargo": "Recepcionista",
+    "departamento": "Recepção",
+    "email": "fernanda.rocha@hotelnebula.com",
+    "telefone": "+55 11 99012-3456",
+    "data_admissao": "2022-09-10T00:00:00Z",
+    "turno": "integral",
+    "ativo": true,
+    "formacoes": [
+      "Hotelaria",
+      "Atendimento ao Cliente",
+      "Espanhol"
+    ]
+  },
+  {
+    "_id": "507f1f77bcf86cd799439208",
+    "nome": "Rafael Almeida",
+    "cargo": "Manutenção",
+    "departamento": "Infraestrutura",
+    "email": "rafael.almeida@hotelnebula.com",
+    "telefone": "+55 11 98765-9012",
+    "data_admissao": "2020-05-20T00:00:00Z",
+    "turno": "matutino",
+    "ativo": true,
+    "formacoes": [
+      "Eletricidade",
+      "Hidráulica",
+      "Ar Condicionado"
+    ]
+  }
+]

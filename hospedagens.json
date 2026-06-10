@@ -1,0 +1,347 @@
+[
+  {
+    "_id": "hp001",
+    "hospede_id": "h001",
+    "quarto_id": "q001",
+    "reserva_id": "r001",
+    "data_checkin": "2024-03-10T15:30:00Z",
+    "data_checkout": "2024-03-15T10:45:00Z",
+    "numero_noites": 5,
+    "numero_hospedes": 2,
+    "status": "finalizada",
+    "pagamento": {
+      "status": "pago",
+      "metodo": "cartao_credito",
+      "valor_total": 2250.00,
+      "data_pagamento": "2024-03-15T11:00:00Z",
+      "detalhes_pagamento": [
+        {
+          "tipo": "entrada",
+          "valor": 1125.00,
+          "data": "2024-03-05T14:00:00Z",
+          "referencia": "pix_001"
+        },
+        {
+          "tipo": "saldo",
+          "valor": 1125.00,
+          "data": "2024-03-15T11:00:00Z",
+          "referencia": "cartao_credit_5678"
+        }
+      ]
+    },
+    "servicos": [
+      {
+        "_id": "s001",
+        "tipo": "room_service",
+        "descricao": "Café da manhã reforçado",
+        "valor": 75.00,
+        "data": "2024-03-11T08:00:00Z",
+        "profissional_id": "p001"
+      },
+      {
+        "_id": "s002",
+        "tipo": "frigobar",
+        "descricao": "Bebidas e lanches variados",
+        "valor": 120.00,
+        "data": "2024-03-13T20:30:00Z",
+        "profissional_id": null
+      },
+      {
+        "_id": "s003",
+        "tipo": "spa",
+        "descricao": "Massagem relaxante 1 hora",
+        "valor": 200.00,
+        "data": "2024-03-14T18:00:00Z",
+        "profissional_id": "p006"
+      }
+    ],
+    "total_servicos": 395.00,
+    "valor_final": 2645.00,
+    "avaliacao_hospedagem": {
+      "nota": 5,
+      "comentario": "Excelente hospedagem, voltarei com certeza!",
+      "data": "2024-03-15T11:20:00Z"
+    }
+  },
+  {
+    "_id": "hp002",
+    "hospede_id": "h002",
+    "quarto_id": "q003",
+    "reserva_id": "r002",
+    "data_checkin": "2024-04-05T15:30:00Z",
+    "data_checkout": "2024-04-09T10:45:00Z",
+    "numero_noites": 4,
+    "numero_hospedes": 2,
+    "status": "finalizada",
+    "pagamento": {
+      "status": "pago",
+      "metodo": "cartao_debito",
+      "valor_total": 880.00,
+      "data_pagamento": "2024-04-09T10:50:00Z",
+      "detalhes_pagamento": [
+        {
+          "tipo": "integral",
+          "valor": 880.00,
+          "data": "2024-04-09T10:50:00Z",
+          "referencia": "cartao_debito_1234"
+        }
+      ]
+    },
+    "servicos": [
+      {
+        "_id": "s004",
+        "tipo": "room_service",
+        "descricao": "Café da manhã",
+        "valor": 75.00,
+        "data": "2024-04-06T08:00:00Z",
+        "profissional_id": "p001"
+      }
+    ],
+    "total_servicos": 75.00,
+    "valor_final": 955.00,
+    "avaliacao_hospedagem": {
+      "nota": 4,
+      "comentario": "Quarto confortável, bom atendimento",
+      "data": "2024-04-09T11:15:00Z"
+    }
+  },
+  {
+    "_id": "hp003",
+    "hospede_id": "h003",
+    "quarto_id": "q002",
+    "reserva_id": "r003",
+    "data_checkin": "2024-05-08T15:30:00Z",
+    "data_checkout": "2024-05-12T10:45:00Z",
+    "numero_noites": 4,
+    "numero_hospedes": 1,
+    "status": "finalizada",
+    "pagamento": {
+      "status": "pago",
+      "metodo": "transferencia_bancaria",
+      "valor_total": 1520.00,
+      "data_pagamento": "2024-05-12T10:50:00Z",
+      "detalhes_pagamento": [
+        {
+          "tipo": "integral",
+          "valor": 1520.00,
+          "data": "2024-05-08T10:00:00Z",
+          "referencia": "transf_bancaria_tech_solutions"
+        }
+      ]
+    },
+    "servicos": [
+      {
+        "_id": "s005",
+        "tipo": "room_service",
+        "descricao": "Café da manhã",
+        "valor": 75.00,
+        "data": "2024-05-09T07:30:00Z",
+        "profissional_id": "p001"
+      },
+      {
+        "_id": "s006",
+        "tipo": "room_service",
+        "descricao": "Almoço no quarto",
+        "valor": 120.00,
+        "data": "2024-05-11T12:00:00Z",
+        "profissional_id": "p006"
+      }
+    ],
+    "total_servicos": 195.00,
+    "valor_final": 1715.00,
+    "avaliacao_hospedagem": {
+      "nota": 5,
+      "comentario": "Perfeito para trabalho, internet excelente!",
+      "data": "2024-05-12T11:00:00Z"
+    }
+  },
+  {
+    "_id": "hp004",
+    "hospede_id": "h004",
+    "quarto_id": "q004",
+    "reserva_id": "r004",
+    "data_checkin": "2024-05-20T15:30:00Z",
+    "data_checkout": "2024-05-22T10:45:00Z",
+    "numero_noites": 2,
+    "numero_hospedes": 1,
+    "status": "finalizada",
+    "pagamento": {
+      "status": "pago",
+      "metodo": "cartao_credito",
+      "valor_total": 300.00,
+      "data_pagamento": "2024-05-22T10:50:00Z",
+      "detalhes_pagamento": [
+        {
+          "tipo": "integral",
+          "valor": 300.00,
+          "data": "2024-05-22T10:50:00Z",
+          "referencia": "cartao_credit_9999"
+        }
+      ]
+    },
+    "servicos": [],
+    "total_servicos": 0.00,
+    "valor_final": 300.00,
+    "avaliacao_hospedagem": {
+      "nota": 4,
+      "comentario": "Bom custo benefício, quarto limpo",
+      "data": "2024-05-22T11:10:00Z"
+    }
+  },
+  {
+    "_id": "hp005",
+    "hospede_id": "h006",
+    "quarto_id": "q005",
+    "reserva_id": "r006",
+    "data_checkin": "2024-06-05T15:30:00Z",
+    "data_checkout": "2024-06-08T10:45:00Z",
+    "numero_noites": 3,
+    "numero_hospedes": 2,
+    "status": "finalizada",
+    "pagamento": {
+      "status": "pago",
+      "metodo": "cartao_credito_premium",
+      "valor_total": 1950.00,
+      "data_pagamento": "2024-06-08T11:00:00Z",
+      "detalhes_pagamento": [
+        {
+          "tipo": "integral",
+          "valor": 1950.00,
+          "data": "2024-06-08T11:00:00Z",
+          "referencia": "amex_premium_7890"
+        }
+      ]
+    },
+    "servicos": [
+      {
+        "_id": "s007",
+        "tipo": "room_service",
+        "descricao": "Café da manhã de luxo",
+        "valor": 150.00,
+        "data": "2024-06-06T08:00:00Z",
+        "profissional_id": "p005"
+      },
+      {
+        "_id": "s008",
+        "tipo": "spa",
+        "descricao": "Spa completo (facial + massagem)",
+        "valor": 350.00,
+        "data": "2024-06-06T16:00:00Z",
+        "profissional_id": "p006"
+      },
+      {
+        "_id": "s009",
+        "tipo": "concierge",
+        "descricao": "Ingressos para teatro + transfer",
+        "valor": 250.00,
+        "data": "2024-06-07T14:00:00Z",
+        "profissional_id": "p009"
+      }
+    ],
+    "total_servicos": 750.00,
+    "valor_final": 2700.00,
+    "avaliacao_hospedagem": {
+      "nota": 5,
+      "comentario": "Experiência de cinco estrelas! Atendimento impecável, voltarei certamente",
+      "data": "2024-06-08T11:30:00Z"
+    }
+  },
+  {
+    "_id": "hp006",
+    "hospede_id": "h007",
+    "quarto_id": "q005",
+    "reserva_id": "r007",
+    "data_checkin": "2024-06-12T15:30:00Z",
+    "data_checkout": "2024-06-16T10:45:00Z",
+    "numero_noites": 4,
+    "numero_hospedes": 3,
+    "status": "finalizada",
+    "pagamento": {
+      "status": "pago",
+      "metodo": "cartao_credito",
+      "valor_total": 2600.00,
+      "data_pagamento": "2024-06-16T11:00:00Z",
+      "detalhes_pagamento": [
+        {
+          "tipo": "entrada",
+          "valor": 1300.00,
+          "data": "2024-06-12T10:00:00Z",
+          "referencia": "pix_002"
+        },
+        {
+          "tipo": "saldo",
+          "valor": 1300.00,
+          "data": "2024-06-16T11:00:00Z",
+          "referencia": "cartao_credit_4444"
+        }
+      ]
+    },
+    "servicos": [
+      {
+        "_id": "s010",
+        "tipo": "room_service",
+        "descricao": "Café da manhã infantil",
+        "valor": 100.00,
+        "data": "2024-06-13T08:00:00Z",
+        "profissional_id": "p001"
+      },
+      {
+        "_id": "s011",
+        "tipo": "animacao_infantil",
+        "descricao": "Serviço de babysitter (4 horas)",
+        "valor": 200.00,
+        "data": "2024-06-14T18:00:00Z",
+        "profissional_id": "p009"
+      }
+    ],
+    "total_servicos": 300.00,
+    "valor_final": 2900.00,
+    "avaliacao_hospedagem": {
+      "nota": 5,
+      "comentario": "Perfeito para famílias! Espaço amplo, atendimento dedicado. Recomendo!",
+      "data": "2024-06-16T11:20:00Z"
+    }
+  },
+  {
+    "_id": "hp007",
+    "hospede_id": "h008",
+    "quarto_id": "q006",
+    "reserva_id": "r008",
+    "data_checkin": "2024-06-18T15:30:00Z",
+    "data_checkout": "2024-06-21T10:45:00Z",
+    "numero_noites": 3,
+    "numero_hospedes": 2,
+    "status": "finalizada",
+    "pagamento": {
+      "status": "pago",
+      "metodo": "cartao_credito",
+      "valor_total": 840.00,
+      "data_pagamento": "2024-06-21T11:00:00Z",
+      "detalhes_pagamento": [
+        {
+          "tipo": "integral",
+          "valor": 840.00,
+          "data": "2024-06-21T11:00:00Z",
+          "referencia": "cartao_credit_2222"
+        }
+      ]
+    },
+    "servicos": [
+      {
+        "_id": "s012",
+        "tipo": "room_service",
+        "descricao": "Café da manhã",
+        "valor": 75.00,
+        "data": "2024-06-19T08:00:00Z",
+        "profissional_id": "p001"
+      }
+    ],
+    "total_servicos": 75.00,
+    "valor_final": 915.00,
+    "avaliacao_hospedagem": {
+      "nota": 5,
+      "comentario": "Vista linda da varanda, quarto confortável. Voltarei sempre!",
+      "data": "2024-06-21T11:15:00Z"
+    }
+  }
+]

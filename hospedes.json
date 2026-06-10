@@ -1,0 +1,166 @@
+[
+  {
+    "_id": "507f1f77bcf86cd799439001",
+    "nome": "João Silva",
+    "email": "joao.silva@gmail.com",
+    "telefone": "+55 11 98765-4321",
+    "cpf": "123.456.789-00",
+    "endereco": {
+      "rua": "Av. Paulista, 1000",
+      "cidade": "São Paulo",
+      "estado": "SP",
+      "cep": "01310-100",
+      "pais": "Brasil"
+    },
+    "data_cadastro": "2024-01-15T10:30:00Z",
+    "preferencias": {
+      "andar": "alto",
+      "tipo_quarto": "suite",
+      "notas": "Alérgico a animais"
+    },
+    "historico_hospedagens": 3,
+    "ativo": true
+  },
+  {
+    "_id": "507f1f77bcf86cd799439002",
+    "nome": "Maria Santos",
+    "email": "maria.santos@hotmail.com",
+    "telefone": "+55 11 97654-3210",
+    "cpf": "987.654.321-00",
+    "endereco": {
+      "rua": "Rua Oscar Freire, 500",
+      "cidade": "São Paulo",
+      "estado": "SP",
+      "cep": "01426-100",
+      "pais": "Brasil"
+    },
+    "data_cadastro": "2023-06-20T14:45:00Z",
+    "preferencias": {
+      "andar": "térreo",
+      "tipo_quarto": "standard",
+      "notas": "Prefere quartos com banheira"
+    },
+    "historico_hospedagens": 1,
+    "ativo": true
+  },
+  {
+    "_id": "507f1f77bcf86cd799439003",
+    "nome": "Carlos Oliveira",
+    "email": "carlos.oliveira@yahoo.com",
+    "telefone": "+55 11 99876-5432",
+    "cpf": "456.789.123-00",
+    "endereco": {
+      "rua": "Av. Brigadeiro Faria Lima, 2500",
+      "cidade": "São Paulo",
+      "estado": "SP",
+      "cep": "01451-000",
+      "pais": "Brasil"
+    },
+    "data_cadastro": "2024-03-10T09:15:00Z",
+    "preferencias": null,
+    "historico_hospedagens": 5,
+    "ativo": true
+  },
+  {
+    "_id": "507f1f77bcf86cd799439004",
+    "nome": "Ana Costa",
+    "email": "ana.costa@outlook.com",
+    "telefone": "+55 11 98234-5678",
+    "cpf": "789.123.456-00",
+    "endereco": {
+      "rua": "Rua Padre João Manuel, 755",
+      "cidade": "São Paulo",
+      "estado": "SP",
+      "cep": "01410-050",
+      "pais": "Brasil"
+    },
+    "data_cadastro": "2024-02-22T16:20:00Z",
+    "preferencias": {
+      "andar": "médio",
+      "tipo_quarto": "deluxe",
+      "notas": "Gosta de quartos com vista"
+    },
+    "historico_hospedagens": 2,
+    "ativo": true
+  },
+  {
+    "_id": "507f1f77bcf86cd799439005",
+    "nome": "Roberto Ferreira",
+    "email": "roberto.ferreira@gmail.com",
+    "telefone": "+55 11 97789-0123",
+    "cpf": "321.654.987-00",
+    "endereco": {
+      "rua": "Av. Imigrantes, 1500",
+      "cidade": "São Paulo",
+      "estado": "SP",
+      "cep": "04080-001",
+      "pais": "Brasil"
+    },
+    "data_cadastro": "2023-11-05T11:00:00Z",
+    "preferencias": null,
+    "historico_hospedagens": 8,
+    "ativo": true
+  },
+  {
+    "_id": "507f1f77bcf86cd799439006",
+    "nome": "Juliana Alves",
+    "email": "juliana.alves@gmail.com",
+    "telefone": "+55 11 98901-2345",
+    "cpf": "654.987.321-00",
+    "endereco": {
+      "rua": "Rua Bandeira, 702",
+      "cidade": "São Paulo",
+      "estado": "SP",
+      "cep": "01405-000",
+      "pais": "Brasil"
+    },
+    "data_cadastro": "2024-04-18T13:30:00Z",
+    "preferencias": {
+      "andar": "alto",
+      "tipo_quarto": "suite",
+      "notas": "Cama queen size preferida"
+    },
+    "historico_hospedagens": 4,
+    "ativo": true
+  },
+  {
+    "_id": "507f1f77bcf86cd799439007",
+    "nome": "Pedro Gomes",
+    "email": "pedro.gomes@hotmail.com",
+    "telefone": "+55 11 99012-3456",
+    "cpf": "159.753.456-00",
+    "endereco": {
+      "rua": "Av. Europa, 1000",
+      "cidade": "São Paulo",
+      "estado": "SP",
+      "cep": "01449-000",
+      "pais": "Brasil"
+    },
+    "data_cadastro": "2024-05-03T10:45:00Z",
+    "preferencias": null,
+    "historico_hospedagens": 1,
+    "ativo": true
+  },
+  {
+    "_id": "507f1f77bcf86cd799439008",
+    "nome": "Fernanda Martins",
+    "email": "fernanda.martins@gmail.com",
+    "telefone": "+55 11 98765-9012",
+    "cpf": "753.951.852-00",
+    "endereco": {
+      "rua": "Rua Vergueiro, 3000",
+      "cidade": "São Paulo",
+      "estado": "SP",
+      "cep": "01504-001",
+      "pais": "Brasil"
+    },
+    "data_cadastro": "2023-09-12T15:20:00Z",
+    "preferencias": {
+      "andar": "térreo",
+      "tipo_quarto": "standard",
+      "notas": "Acesso fácil à rua preferido"
+    },
+    "historico_hospedagens": 6,
+    "ativo": true
+  }
+]

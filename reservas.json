@@ -1,0 +1,162 @@
+[
+  {
+    "_id": "507f1f77bcf86cd799439301",
+    "hospede_id": "507f1f77bcf86cd799439001",
+    "quarto_id": "507f1f77bcf86cd799439101",
+    "data_checkin": "2024-07-10T15:00:00Z",
+    "data_checkout": "2024-07-15T11:00:00Z",
+    "numero_noites": 5,
+    "preco_noite": 450.00,
+    "preco_total": 2250.00,
+    "status": "confirmada",
+    "numero_hospedes": 2,
+    "data_reserva": "2024-06-05T09:20:00Z",
+    "observacoes": "Hóspede solicitou cama queen size",
+    "cancelamento": {
+      "cancelada": false,
+      "data": null,
+      "motivo": null,
+      "multa": null
+    }
+  },
+  {
+    "_id": "507f1f77bcf86cd799439302",
+    "hospede_id": "507f1f77bcf86cd799439002",
+    "quarto_id": "507f1f77bcf86cd799439103",
+    "data_checkin": "2024-06-20T14:30:00Z",
+    "data_checkout": "2024-06-23T10:00:00Z",
+    "numero_noites": 3,
+    "preco_noite": 180.00,
+    "preco_total": 540.00,
+    "status": "confirmada",
+    "numero_hospedes": 1,
+    "data_reserva": "2024-05-25T11:00:00Z",
+    "observacoes": null,
+    "cancelamento": {
+      "cancelada": false,
+      "data": null,
+      "motivo": null,
+      "multa": null
+    }
+  },
+  {
+    "_id": "507f1f77bcf86cd799439303",
+    "hospede_id": "507f1f77bcf86cd799439003",
+    "quarto_id": "507f1f77bcf86cd799439104",
+    "data_checkin": "2024-08-01T16:00:00Z",
+    "data_checkout": "2024-08-05T11:00:00Z",
+    "numero_noites": 4,
+    "preco_noite": 650.00,
+    "preco_total": 2600.00,
+    "status": "confirmada",
+    "numero_hospedes": 4,
+    "data_reserva": "2024-07-10T13:45:00Z",
+    "observacoes": "Grupo corporativo, requer recepção especial",
+    "cancelamento": {
+      "cancelada": false,
+      "data": null,
+      "motivo": null,
+      "multa": null
+    }
+  },
+  {
+    "_id": "507f1f77bcf86cd799439304",
+    "hospede_id": "507f1f77bcf86cd799439004",
+    "quarto_id": "507f1f77bcf86cd799439102",
+    "data_checkin": "2024-07-22T15:00:00Z",
+    "data_checkout": "2024-07-25T11:00:00Z",
+    "numero_noites": 3,
+    "preco_noite": 320.00,
+    "preco_total": 960.00,
+    "status": "confirmada",
+    "numero_hospedes": 2,
+    "data_reserva": "2024-06-28T10:30:00Z",
+    "observacoes": "Hóspede gosta de quartos com vista",
+    "cancelamento": {
+      "cancelada": false,
+      "data": null,
+      "motivo": null,
+      "multa": null
+    }
+  },
+  {
+    "_id": "507f1f77bcf86cd799439305",
+    "hospede_id": "507f1f77bcf86cd799439005",
+    "quarto_id": "507f1f77bcf86cd799439101",
+    "data_checkin": "2024-09-15T14:00:00Z",
+    "data_checkout": "2024-09-20T11:00:00Z",
+    "numero_noites": 5,
+    "preco_noite": 450.00,
+    "preco_total": 2250.00,
+    "status": "confirmada",
+    "numero_hospedes": 2,
+    "data_reserva": "2024-08-20T09:00:00Z",
+    "observacoes": null,
+    "cancelamento": {
+      "cancelada": false,
+      "data": null,
+      "motivo": null,
+      "multa": null
+    }
+  },
+  {
+    "_id": "507f1f77bcf86cd799439306",
+    "hospede_id": "507f1f77bcf86cd799439006",
+    "quarto_id": "507f1f77bcf86cd799439102",
+    "data_checkin": "2024-07-05T15:30:00Z",
+    "data_checkout": "2024-07-08T10:00:00Z",
+    "numero_noites": 3,
+    "preco_noite": 320.00,
+    "preco_total": 960.00,
+    "status": "pendente",
+    "numero_hospedes": 2,
+    "data_reserva": "2024-06-10T14:20:00Z",
+    "observacoes": "Confirmação pendente de pagamento",
+    "cancelamento": {
+      "cancelada": false,
+      "data": null,
+      "motivo": null,
+      "multa": null
+    }
+  },
+  {
+    "_id": "507f1f77bcf86cd799439307",
+    "hospede_id": "507f1f77bcf86cd799439007",
+    "quarto_id": "507f1f77bcf86cd799439103",
+    "data_checkin": "2024-06-01T14:00:00Z",
+    "data_checkout": "2024-06-02T11:00:00Z",
+    "numero_noites": 1,
+    "preco_noite": 180.00,
+    "preco_total": 180.00,
+    "status": "cancelada",
+    "numero_hospedes": 1,
+    "data_reserva": "2024-05-28T16:15:00Z",
+    "observacoes": null,
+    "cancelamento": {
+      "cancelada": true,
+      "data": "2024-05-30T10:00:00Z",
+      "motivo": "Viagem cancelada",
+      "multa": 36.00
+    }
+  },
+  {
+    "_id": "507f1f77bcf86cd799439308",
+    "hospede_id": "507f1f77bcf86cd799439008",
+    "quarto_id": "507f1f77bcf86cd799439105",
+    "data_checkin": "2024-08-10T14:30:00Z",
+    "data_checkout": "2024-08-15T11:00:00Z",
+    "numero_noites": 5,
+    "preco_noite": 120.00,
+    "preco_total": 600.00,
+    "status": "confirmada",
+    "numero_hospedes": 1,
+    "data_reserva": "2024-07-15T11:45:00Z",
+    "observacoes": null,
+    "cancelamento": {
+      "cancelada": false,
+      "data": null,
+      "motivo": null,
+      "multa": null
+    }
+  }
+]
